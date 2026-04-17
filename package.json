@@ -1,0 +1,13 @@
+{
+  "name": "postman-zh-builder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Build a private Chinese-patched Postman.app on macOS.",
+  "scripts": {
+    "build": "node build_postman_zh.js",
+    "check": "node --check build_postman_zh.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
