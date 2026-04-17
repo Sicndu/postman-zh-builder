@@ -42,6 +42,12 @@ node build_postman_zh.js
 open "dist/Postman ZH.app"
 ```
 
+## 应用界面
+
+构建后的应用界面示意：
+
+![Postman ZH 主界面](./postman-zh-main-ui.png)
+
 ## 可选环境变量
 
 - `DEEPL_AUTH_KEY`
